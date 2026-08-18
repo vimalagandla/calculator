@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="A simple browser calculator" />
+    <title>Calculator</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="calculator" aria-label="Calculator">
+      <div class="calculator__top">
+        <p class="eyebrow">MINIMAL CALCULATOR</p>
+        <button class="theme-button" id="theme-toggle" type="button" aria-label="Toggle color theme">
+          <span aria-hidden="true">◐</span>
+        </button>
+      </div>
+
+      <div class="display" aria-live="polite" aria-atomic="true">
+        <div class="display__history" id="history">&nbsp;</div>
+        <div class="display__value" id="display">0</div>
+      </div>
+
+      <div class="keys" aria-label="Calculator controls">
+        <button class="key key--utility" type="button" data-action="clear">AC</button>
+        <button class="key key--utility" type="button" data-action="delete" aria-label="Delete last digit">DEL</button>
+        <button class="key key--operator" type="button" data-action="operator" data-value="%">%</button>
+        <button class="key key--operator" type="button" data-action="operator" data-value="/">÷</button>
+
+        <button class="key" type="button" data-action="number" data-value="7">7</button>
+        <button class="key" type="button" data-action="number" data-value="8">8</button>
+        <button class="key" type="button" data-action="number" data-value="9">9</button>
+        <button class="key key--operator" type="button" data-action="operator" data-value="*">×</button>
+
+        <button class="key" type="button" data-action="number" data-value="4">4</button>
+        <button class="key" type="button" data-action="number" data-value="5">5</button>
+        <button class="key" type="button" data-action="number" data-value="6">6</button>
+        <button class="key key--operator" type="button" data-action="operator" data-value="-">−</button>
+
+        <button class="key" type="button" data-action="number" data-value="1">1</button>
+        <button class="key" type="button" data-action="number" data-value="2">2</button>
+        <button class="key" type="button" data-action="number" data-value="3">3</button>
+        <button class="key key--operator" type="button" data-action="operator" data-value="+">+</button>
+
+        <button class="key key--wide" type="button" data-action="number" data-value="0">0</button>
+        <button class="key" type="button" data-action="decimal">.</button>
+        <button class="key key--equals" type="button" data-action="equals">=</button>
+      </div>
+    </main>
+    <p class="keyboard-note">Use your keyboard for faster calculations</p>
+    <script src="script.js"></script>
+  </body>
+</html>
